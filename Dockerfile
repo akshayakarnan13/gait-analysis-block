@@ -19,3 +19,4 @@ COPY . .
 
 # 6. Set the entrypoint for Edge Impulse to trigger the training
 ENTRYPOINT ["python", "-u", "train.py"]
+
