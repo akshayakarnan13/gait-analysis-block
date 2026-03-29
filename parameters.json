@@ -1,0 +1,21 @@
+{
+    "version": 1,
+    "type": "learning",
+    "info": {
+        "name": "Gait Analysis RF",
+        "description": "Random Forest for Parkinson's gait detection.",
+        "author": "Akshaya"
+    },
+    "parameters": [
+        {
+            "name": "Num. estimators",
+            "value": 100,
+            "type": "int",
+            "help": "The number of trees in the forest (100 is stable).",
+            "param": "num-estimators"
+        }
+    ],
+    "arguments": [
+        "--num-estimators", "$num-estimators"
+    ]
+}
